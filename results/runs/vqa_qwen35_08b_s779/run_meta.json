@@ -1,0 +1,18 @@
+{
+ "name": "vqa_qwen35_08b_s779",
+ "model": "Qwen/Qwen3.5-0.8B",
+ "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+ "mode": "lora",
+ "seed": 779,
+ "lr": 0.0002,
+ "eff_batch": 8,
+ "micro": 4,
+ "accum": 2,
+ "steps": 3000,
+ "short": 1000,
+ "gc": true,
+ "trainable_params": 7274496,
+ "dtypes": [
+  "torch.float32"
+ ]
+}
